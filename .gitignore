@@ -1,0 +1,46 @@
+# Xcode / Swift
+## User-specific
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+
+## Build
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+## Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.pins
+Package.resolved
+
+## CocoaPods (not used here, but doesn't hurt)
+Pods/
+
+## Carthage (same)
+Carthage/Build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+*~
+
+# Secrets — in case we ever stash an API key or signing profile locally
+*.p12
+*.mobileprovision
+*.cer
+secrets.plist
